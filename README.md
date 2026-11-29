@@ -42,13 +42,7 @@ This repository holds **only the part I built**. The full service lives in the t
 | `playstyle/playstyle_analyzer.py` | Assigns a player's recent games to a style from the exported JSON |
 | `playstyle/playstyle_explain_v2.py` | Builds the evidence sentences and confidence for each style |
 
-The notebook reads Silver tables from Azure Data Lake Gen2. The storage path is a placeholder (`BASE` in the notebook), and no data or trained artifact is included.
 
-## 7. Limitations
-
-- Clusters overlap (silhouette 0.20–0.24); the labels describe tendencies, not distinct player types.
-- SUPPORT is the least stable position (worst bootstrap ARI 0.76).
-- K=3 is fixed for labelling, not selected by the stability rule alone.
 
 ## 8. Credits
 
