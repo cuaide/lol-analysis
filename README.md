@@ -29,7 +29,7 @@ This repository holds **only the part I built**. The full service lives in the t
 
 - **Cleaning:** removed games under 15 minutes, invalid positions, and `inf`/`NaN`/KDA edge cases; analyzed each position separately.
 - **Separating style from skill:** a first version clustered all metrics at once, and clusters split into "good vs bad" players. I split features into style axes and performance axes and clustered style axes only. I used robust Z-scores (median/IQR, clipped at ±3), row-wise profile centering, and a regression that removes win and performance-level components from the style axes.
-- **Choosing K:** compared K-Means with Gaussian Mixture Models. For K-Means, each K from 2 to 5 was scored on silhouette, smallest-cluster share and bootstrap ARI, because silhouette alone always picked K=2. The final model uses K=3 per position, which matches the three named styles per position.
+- **Choosing K:** compared K-Means with Gaussian Mixture Models. For K-Means, each K from 2 to 5 was scored on silhouette, smallest-cluster share and bootstrap ARI, because silhouette alone always picked K=2.
 - **Diagnostics:** per-game assignment margin, ambiguous-game rate, and a check that clusters do not separate by win rate (`playstyle/cluster_diagnostics.py`).
 - **Serving artifact:** exported centroids and statistics to JSON so that inference runs in plain Python/NumPy without Spark (`playstyle_analyzer.py`, `playstyle_explain_v2.py`).
 
