@@ -44,6 +44,6 @@ This repository holds **only the part I built**. The full service lives in the t
 
 
 
-## 8. Credits
+## 7. Credits
 
 Data collection, feedback model, RAG and most of the frontend were built by teammates; see the team repository. Code here is copied from the team repository under its MIT License (`THIRD_PARTY_LICENSE`).
